@@ -1,4 +1,4 @@
-Instrucciones de compilación y ejecución - Taller 1
+**Instrucciones de compilación y ejecución - Taller 1**
 
 Entorno de desarrollo: Terminal de Ubuntu 22.04 mediante WSL.
 
